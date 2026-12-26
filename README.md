@@ -89,22 +89,22 @@ Sample Interactions:
 1. input: im really pumped for this workout, give something to listen to
    output: That's awesome to hear! Here are a few high-energy songs that are perfect for getting you pumped up during your workout:
 
-  1. **"Eye of the Tiger" by Survivor** - This classic anthem is often associated with motivation and perseverance, making it an ideal choice to push you through those tough moments.
+     1.**"Eye of the Tiger" by Survivor** - This classic anthem is often associated with motivation and perseverance, making it an ideal choice to push you through those tough moments.
   
-  2. **"Lose Yourself" by Eminem** - This intense track encourages you to seize the moment and give it your all, making it a great companion for a workout that demands focus and energy.
+     2.**"Lose Yourself" by Eminem** - This intense track encourages you to seize the moment and give it your all, making it a great companion for a workout that demands focus and energy.
   
-  3. **"Can't Hold Us" by Macklemore & Ryan Lewis** - This upbeat track has an infectious energy that can really elevate your spirits and keep you moving throughout your workout.
+     3.**"Can't Hold Us" by Macklemore & Ryan Lewis** - This upbeat track has an infectious energy that can really elevate your spirits and keep you moving throughout your workout.
   
   Enjoy your session!
 
 2. input: im sad i need a cry
    output: I'm sorry to hear that you're feeling sad. Here are a few songs that can resonate with those emotions and help you release some feelings:
 
-    1. **"Skinny Love" by Bon Iver** - This song captures the feeling of heartbreak and longing, with its raw and emotional lyrics that many find relatable in times of sadness.
+   1.**"Skinny Love" by Bon Iver** - This song captures the feeling of heartbreak and longing, with its raw and emotional lyrics that many find relatable in times of sadness.
     
-    2. **"Someone Like You" by Adele** - Adele's powerful voice and heartfelt lyrics about loss and acceptance can be cathartic, allowing for a good cry.
+   2.**"Someone Like You" by Adele** - Adele's powerful voice and heartfelt lyrics about loss and acceptance can be cathartic, allowing for a good cry.
     
-    3. **"Breathe Me" by Sia** - This song encapsulates feelings of vulnerability and despair, making it a poignant choice for when you need to let your emotions flow.
+   3.**"Breathe Me" by Sia** - This song encapsulates feelings of vulnerability and despair, making it a poignant choice for when you need to let your emotions flow.
     
     Remember, it's okay to feel sad sometimes. Take care of yourself!
 
