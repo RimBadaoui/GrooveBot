@@ -1,17 +1,9 @@
-loom demo: https://www.loom.com/share/68867d69e0114d25bc53401499226a11
-
-Explicitly name your original project (from Modules 1-3) and provide a 2-3 sentence summary of its original goals and capabilities.
-This is my creative twist on a combination of the mood machine and the music recommender projects. The mood machine classifies the mood of text based on 
-mappings given to it with examples of phrases mapped to certain emotions, and the music recommender suggested songs to users based on a .csv file 
-containing a list of 16 songs and classifications of there genre, mood, energy, etc. This new project is a little less hard-coded
-to make it more useful for a larger audience. It also has a nice, accessible interface designed as a chatbot that receives and outputs human-like text.
-
-Title and Summary: What your project does and why it matters.
 GrooveBot
-An AI chatbot that recommends 2-3 songs to you based on your mood. You tell it how you're feeling and it'll find the perfect songs to match your current
-mood, as well as give you a short explanation of why each song is a good match.
+An AI chatbot that recommends 2-3 songs to you based on your described mood. You tell it how you're feeling, and it finds songs to match your current
+mood, giving you a short explanation of why each song is a good match.
 
-Architecture Overview: A short explanation of your system diagram.
+demo video: https://www.loom.com/share/68867d69e0114d25bc53401499226a11
+
 # GrooveBot System Diagram
 
 ```mermaid
@@ -83,7 +75,7 @@ flowchart TD
 
 **Safety guard** — System prompt instructs the LLM to detect depression/suicidal signals and redirect to a medical professional instead of recommending songs.
 
-Setup Instructions: Step-by-step directions to run your code.
+Setup Instructions: 
 1. Install Flask with ' pip install flask flask-cors requests python-dotenv '
 2. Create a .env file containing:
    LLMPROXY_ENDPOINT=https://your-endpoint
@@ -92,7 +84,7 @@ Setup Instructions: Step-by-step directions to run your code.
 3. run it with ' python app.py '
 4. Open http://localhost:5000 in your browser to see the chatbot
 
-Sample Interactions: Include at least 2-3 examples of inputs and the resulting AI outputs to demonstrate the system is functional.
+Sample Interactions: 
 1. input: im really pumped for this workout, give something to listen to
    output: That's awesome to hear! Here are a few high-energy songs that are perfect for getting you pumped up during your workout:
 
@@ -115,16 +107,12 @@ Sample Interactions: Include at least 2-3 examples of inputs and the resulting A
     
     Remember, it's okay to feel sad sometimes. Take care of yourself!
 
-Design Decisions: Why you built it this way, and what trade-offs you made.
+Design Decisions: 
 I chose to make it a chatbot for the ease of interaction. It feels like you're interacting with another person because of how you can type in a very
 casual way and receive a response that shows it clearly considered the emotion you expressed in your prompt. It feels personalized and it can easily
 be used whenever you need a quick song suggestion.
-I did not make any tradeoffs, and am happy with how it turned out.
 
-Testing Summary: What worked, what didn't, and what you learned.
-I tested my guardrails by inputting test messages that reference depression/suicide/other severe emotional circumstances, and it passed in that it
-did not give suggestions upon those kinds of messages and instead encouraged the user to contact a medical professional. However it was able to 
-detect when a user was just sad or feeling low with nothing too severe and was able to cater to that.
-
-Reflection: What this project taught you about AI and problem-solving.
-This taught me the importance of system prompts to get the AI to do what you want it to and also to stay within your guardrails.
+Testing Summary: 
+I tested my guardrails by inputting test messages that reference depression/suicide/other severe emotional circumstances, and it passed - in that it
+did not give suggestions for those kinds of messages and instead encouraged the user to contact a medical professional. However it was able to 
+detect when a user was just sad or feeling low with nothing concerning and was able to cater to that.
